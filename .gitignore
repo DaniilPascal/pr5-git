@@ -1,0 +1,5 @@
+*.o
+*.dylib
+*.exe
+*.so
+*.dll
