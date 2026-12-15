@@ -10,7 +10,7 @@ int main(void) {
     }
     srand(42);
     if (choice == 1) {
-        void *lib = dlopen("./libarray_lib.dylib", RTLD_LAZY);
+        void *lib = dlopen("./libarray_lib.so", RTLD_LAZY);
         if (!lib) {
             printf("dlopen error: %s\n", dlerror());
             return 1;
@@ -27,7 +27,7 @@ int main(void) {
         print(a, 20);
         dlclose(lib);
     } else if (choice == 2) {
-        void *lib = dlopen("./libmatrix_lib.dylib", RTLD_LAZY);
+        void *lib = dlopen("./libmatrix_lib.so", RTLD_LAZY);
         if (!lib) {
             printf("dlopen error: %s\n", dlerror());
             return 1;
